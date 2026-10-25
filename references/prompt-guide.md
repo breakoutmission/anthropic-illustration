@@ -32,4 +32,12 @@ Inspect topic recognition, line character, abstraction, spacing and flatness sep
 
 Use an image viewer for line character, concept, density, and spacing. File metadata can confirm actual dimensions, ratio, color mode, and alpha. Pixel samples can reveal nonuniform flat fields, but do not prove visual similarity. Do not claim an exact color match from one sample or quality from dimensions alone.
 
+### Acceptance record
+
+Review identity, line/fill cooperation, line character, detail economy, spacing, and flatness separately. For each, record `pass` (meets the relevant request/reference), `partial` (usable with a specific remaining deviation), or `fail` (does not meet it), plus one short observation tied to the image. Use thumbnails for recognition and balance, and full size for contours and fills. Uninspected criteria are `not checked`, never assumed to pass. Respect explicit pure-abstraction requests when evaluating identity.
+
+Wrong subject, lost user-required features, unrequested text, or unintended subject clipping block acceptance. Correct the worst failure once by default and reassess all criteria, including previously correct ones. A remaining blocker means an unaccepted candidate; a remaining style deviation means a candidate with disclosed limitations. Do not average away an identity failure, equate a saved file with approval, or claim verified reference fit when criteria remain partial, failed, or unchecked. Further generation requires an expanded user request or an already authorized iteration budget, not an automatic retry loop.
+
+Keep this record compact and beside the image: original request; skill Git revision (or file hashes, noting uncommitted changes); generator; references actually passed versus only inspected; generation and correction prompts; output filename/hash and actual dimensions; criterion statuses and observations. Record unavailable metadata as unknown rather than inventing it. Include paths and only the material remaining issues in the user-facing response.
+
 Keep prompts beside final project images. Save a sibling output for revisions unless replacement is explicitly requested. If the tool is unavailable, report the limitation and use a fallback only when authorized by the user and the applicable image-generation instructions.
