@@ -1,13 +1,13 @@
 # Prompt guide
 
-Use [the abstraction method](concept-abstraction.md) to preserve subject identity before simplifying. Describe the recognizable subjects and one action concretely. Use a relational metaphor only when it improves communication; keep pure abstraction for explicit requests. The concept card is a reasoning aid, not text to paste wholesale into the generator.
+Use [the abstraction method](concept-abstraction.md) to preserve subject identity before simplifying. Describe the recognizable subjects and one action, relation, or characteristic state concretely. Use a relational metaphor only when it improves communication; keep pure abstraction for explicit requests. The concept card is a reasoning aid, not text to paste wholesale into the generator.
 
 ```text
 Use case: stylized-concept
 Asset type: [editorial illustration / cover / social image]
-Primary request: Make [actual topic] recognizable through [one economical action or metaphor].
+Primary request: Make [actual topic] recognizable through [one economical action, relation, characteristic state, or appropriate metaphor].
 Identity cues: [essential subjects/features to preserve; no fixed quota].
-Subject: [compact group, simplified forms and the action connecting them].
+Subject: [compact subject or group, simplified forms, and the intended action, relation, or state].
 Scene/backdrop: uniform full-bleed opaque [name, hex] field; broad empty margins.
 Line choreography: [a few long gestures, where their widths swell/narrow, which unequal loops turn back, and where contours intentionally stop].
 Style/medium: Anthropic editorial gestures in opaque near-black #141413; contour-scale weight with local width variation, modestly swollen round ends, broad irregular curves, unequal return loops, incomplete contours. Lines remain contours, not thick ribbons. Ivory is a flat shape, never a shaded fold. Shape-level irregularity without surface texture.

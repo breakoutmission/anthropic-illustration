@@ -92,4 +92,4 @@ Transfer the grammar, not the literal arrangement. If the user supplies new targ
 | Thin uniform food/utility icon | Redraw with a few substantial variable-width gestures and incomplete contours |
 | Variable-width contour becomes a broad band | Reduce overall stroke weight to reference scale; keep only modest local swelling |
 | White material becomes a shaded 3D ribbon | Flatten the shape; suggest its bend through topology, not lighting |
-| A literal inventory of the topic | Return to the underlying relation; retain at most one identification cue |
+| A literal inventory of the topic | Remove redundant inventory while retaining the minimum cues needed to distinguish the topic; do not impose a fixed cue count |

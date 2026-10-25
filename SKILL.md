@@ -10,7 +10,7 @@ Read [line grammar](references/style-grammar.md), [abstraction method](reference
 ## Workflow
 
 1. Extract topic, use, ratio, and text. Default to 1:1, no text, recognizable simplification. Reserve pure abstraction for explicit requests.
-2. Identify essential cues and one action. Compare three concepts; prioritize topic recognition, then economy. Preserve identity; simplify details and scenery.
+2. Identify the minimum distinguishing cues and one action, relation, or characteristic state. Compare three concepts; prioritize topic recognition, then economy. Preserve user-required features; simplify details and scenery.
 3. Specify gestural paths: changing width, modestly swollen ends, asymmetric loops, purposeful gaps. Give ivory a semantic role; a large carrier is optional. Avoid uniform outlines and broad bands.
 4. Prompt and use the built-in image generator. Follow its reference-input contract; if references cannot be passed, describe inspected properties. References are not edit targets.
 5. Check topic recognition, line character, abstraction, spacing, and flatness. Correct the worst failure once; recheck and disclose issues.
@@ -18,4 +18,4 @@ Read [line grammar](references/style-grammar.md), [abstraction method](reference
 
 ## Gates
 
-The topic and action remain inferable without a caption. Black strokes vary in shape, not noise. Ivory interacts with gestures; space dominates. Use black, ivory, one opaque flat background. Reject generic metaphors that lose identity, uniform outlines, catalogues, arbitrary geometry, grain, shadows, badges, tangles, copied layouts, and unrequested text. User requirements override defaults.
+The topic and intended action, relation, or characteristic state remain inferable without a caption. Black strokes vary in shape, not noise. Ivory interacts with gestures; space dominates. Use black, ivory, one opaque flat background. Reject generic metaphors that lose identity, uniform outlines, catalogues, arbitrary geometry, grain, shadows, badges, tangles, copied layouts, and unrequested text. User requirements override defaults.

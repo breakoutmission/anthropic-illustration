@@ -2,25 +2,25 @@
 
 ## Starting point
 
-An editorial illustration simplifies a topic while retaining its essential identity. The default is recognizable subject forms, an economical action, and stylized drawing. Do not confuse simplifying depiction with replacing the subject by a generic concept.
+An editorial illustration simplifies a topic while retaining its essential identity. The default is recognizable subject forms, an economical action, relation, or characteristic state, and stylized drawing. Do not confuse simplifying depiction with replacing the subject by a generic concept.
 
-Start from the user's intended subject. Identify the cues that distinguish it from neighboring topics, then derive its central action. Do not invent an unrelated moral or message. Hands, globes and nodes are reference objects, not mandatory motifs.
+Start from the user's intended subject. Identify the cues that distinguish it from neighboring topics, then identify its central action, relation, or characteristic state. A static object does not need an invented action. Do not invent an unrelated moral or message. Hands, globes and nodes are reference objects, not mandatory motifs.
 
 ## Compact concept pass
 
 Before prompting, make a short internal concept card:
 
 - Topic identity: what should a viewer infer without reading the title?
-- Essential cues: the subject forms and action needed for that inference.
+- Essential cues: the subject forms and action, relation, or state needed for that inference.
 - Details to omit: unnecessary setting, tools, anatomy, decoration or repeated objects.
 - Three candidate concepts: different compositions or mechanisms, not color variants.
-- Selected concept: essential subjects interacting through one action.
+- Selected concept: essential subjects expressing one action, relation, or characteristic state.
 - Ambiguity check: what other topics could this image equally represent?
 - Black and ivory roles: the gesture and material each contributes.
 
 Do this without requiring user approval or exposing a lengthy brainstorm. Show only a short direction when useful.
 
-Choose for topic recognition first, then action clarity, economy and reference fit. No fixed cue quota: retain the minimum needed to distinguish the actual subject. A few simplified objects are valid; reject an inventory only when it adds clutter without meaning.
+Choose for topic recognition first, then clarity of the action, relation, or state, economy and reference fit. No fixed cue quota: retain the minimum needed to distinguish the actual subject. A few simplified objects are valid; reject an inventory only when it adds clutter without meaning.
 
 ## Translation operators
 
@@ -36,7 +36,7 @@ Do not force every topic into hands, a globe, a keyhole, or a node diagram. Thos
 
 ## Abstraction distance
 
-- Recognizable simplification: retain essential subjects and action, remove detail, and draw with gestural shorthand. Default.
+- Recognizable simplification: retain essential subjects and their action, relation, or state, remove detail, and draw with gestural shorthand. Default.
 - Relational metaphor: transform the action while preserving enough distinctive cues. Use when it improves the topic's communication.
 - Pure abstraction: focus on topology, rhythm or material contrast with fewer identifiable subjects. Use only when explicitly requested; explain potential loss of topic recognition briefly.
 
@@ -57,9 +57,9 @@ The example compositions are optional reasoning models. Invent another compositi
 
 ## Gates
 
-1. Can a viewer infer the requested topic family and action without the title?
+1. Can a viewer infer the requested topic family and intended action, relation, or state without the title?
 2. What essential cues distinguish it from several unrelated subjects? Restore missing cues if the metaphor is too generic.
-3. Are forms interacting through a meaningful contact, crossing, gap, or transformation?
+3. When the concept involves interaction, is the contact, crossing, gap, or transformation meaningful? For a static subject, is its characteristic form or state clear?
 4. Does the image avoid both a literal catalogue and unrelated decorative geometry?
 5. If the user explicitly requested a literal object, have its required features been preserved?
 
