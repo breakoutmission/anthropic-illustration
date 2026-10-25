@@ -1,0 +1,66 @@
+# Recognizable simplification
+
+## Starting point
+
+An editorial illustration simplifies a topic while retaining its essential identity. The default is recognizable subject forms, an economical action, and stylized drawing. Do not confuse simplifying depiction with replacing the subject by a generic concept.
+
+Start from the user's intended subject. Identify the cues that distinguish it from neighboring topics, then derive its central action. Do not invent an unrelated moral or message. Hands, globes and nodes are reference objects, not mandatory motifs.
+
+## Compact concept pass
+
+Before prompting, make a short internal concept card:
+
+- Topic identity: what should a viewer infer without reading the title?
+- Essential cues: the subject forms and action needed for that inference.
+- Details to omit: unnecessary setting, tools, anatomy, decoration or repeated objects.
+- Three candidate concepts: different compositions or mechanisms, not color variants.
+- Selected concept: essential subjects interacting through one action.
+- Ambiguity check: what other topics could this image equally represent?
+- Black and ivory roles: the gesture and material each contributes.
+
+Do this without requiring user approval or exposing a lengthy brainstorm. Show only a short direction when useful.
+
+Choose for topic recognition first, then action clarity, economy and reference fit. No fixed cue quota: retain the minimum needed to distinguish the actual subject. A few simplified objects are valid; reject an inventory only when it adds clutter without meaning.
+
+## Translation operators
+
+| Operator | Visual mechanism | Meaning constraint |
+|---|---|---|
+| Complement | Two unlike shapes fit, cradle, or wrap one another | Their difference contributes to a shared whole |
+| Transformation | One path changes shape or function across a gap | Preserve a trace of what changes |
+| Constraint/opening | A recognizable constraint opens around the subject | Preserve the subject and type of constraint; omit a full scene |
+| Exchange | Two forms give and receive through a shared contour | Show a transfer, not an arbitrary pair |
+| Support | One gesture carries, shields, or steadies a form | The contact has a readable structural role |
+
+Do not force every topic into hands, a globe, a keyhole, or a node diagram. Those are reference objects, not a mandatory motif vocabulary.
+
+## Abstraction distance
+
+- Recognizable simplification: retain essential subjects and action, remove detail, and draw with gestural shorthand. Default.
+- Relational metaphor: transform the action while preserving enough distinctive cues. Use when it improves the topic's communication.
+- Pure abstraction: focus on topology, rhythm or material contrast with fewer identifiable subjects. Use only when explicitly requested; explain potential loss of topic recognition briefly.
+
+“More abstract” is normally a relative correction: move one step from the existing image, not automatically to pure abstraction. First remove excess details, merge contours and reduce object count; preserve the cues carrying identity. A simplified real subject is allowed. Neither shrinking a busy scene nor replacing every noun with a circle resolves the design problem.
+
+Distinguish three axes: depiction style (realistic versus gestural), composition density (scene versus compact group), and semantic distance (direct subject versus metaphor). Changing line style or reducing density need not erase subject identity.
+
+## Examples as reasoning patterns
+
+| Topic | Identity and action to retain | Recognizable shorthand | Avoid by default |
+|---|---|---|---|
+| Tomato and scrambled egg stir-fry | Tomato identity, soft egg pieces, mixing | A few recognizable tomato/egg forms joined by one mixing gesture; retain a shallow pan cue if needed | Full kitchen, many wedges and seeds, several tools |
+| Breakout / escape | A person, confinement, crossing its opening | One gestural figure emerging through a small fragment of bent bars | Complete jail, guards, tools, dense environment; generic loop and seed with no confinement identity |
+| Collaboration | Distinct participants act together | Two simplified gestures jointly support one recognizable shared form | Dense network or many people and desks |
+| Learning | Knowledge is received and applied | A simplified reader/book relation transformed by one useful gesture | Book, brain, bulb and ladder all together |
+
+The example compositions are optional reasoning models. Invent another composition if repeating one would become formulaic.
+
+## Gates
+
+1. Can a viewer infer the requested topic family and action without the title?
+2. What essential cues distinguish it from several unrelated subjects? Restore missing cues if the metaphor is too generic.
+3. Are forms interacting through a meaningful contact, crossing, gap, or transformation?
+4. Does the image avoid both a literal catalogue and unrelated decorative geometry?
+5. If the user explicitly requested a literal object, have its required features been preserved?
+
+Exact brand/title wording need not be guessed. The underlying subject should remain recognizable; a written explanation cannot compensate for removing its identity. If unsure, prioritize recognizability over conceptual elegance. Explicit user requests for pure abstraction override this default.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Anthropic Illustration"
+  short_description: "Create recognizable Anthropic-style gestural illustrations"
+  default_prompt: "Use $anthropic-illustration to simplify my topic recognizably."

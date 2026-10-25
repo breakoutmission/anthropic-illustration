@@ -1,0 +1,18 @@
+interface:
+  display_name: "Anthropic Illustration"
+  short_description: "Create recognizable Anthropic-style gestural illustrations"
+  default_prompt: "Use $anthropic-illustration to simplify my topic recognizably."
+compatibility:
+  canonical_format: "skill-md"
+  adapter_targets: [openai]
+  activation:
+    mode: "description"
+  execution:
+    context: "inline"
+    shell: "powershell"
+  trust:
+    source_tier: "local"
+    remote_inline_execution: "forbid"
+    remote_metadata_policy: "data-only"
+  degradation:
+    openai: "Image generator required."
