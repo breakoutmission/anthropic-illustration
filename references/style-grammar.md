@@ -12,6 +12,8 @@ The bundled screenshots are user-supplied visual targets. Their provenance beyon
 
 These are roles, not a mandatory stack. Ivory can sit beside, inside, or across a black contour. Some drawings use several small ivory nodes and no carrier at all. A book may have ivory pages; a globe may have an irregular ivory disc; a dialogue may combine an unfilled black bubble with one ivory bubble. Keep the background visible inside open black contours.
 
+Before prompting, name the actual boundary assignments: which black path conveys structure or action, which ivory edge needs no black outline, and where background remains visible if an opening serves the subject. For example, a paper edge can be defined by the ivory fill while an open black hand conveys support. These are composition choices, not a quota of missing edges. Preserve required object connections and readable silhouettes. During review, point to the corresponding locations in the image; color names alone do not establish line/fill cooperation.
+
 ## Palette
 
 Black `#141413`, ivory `#FAF9F5`, and exactly one background family by default:

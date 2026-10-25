@@ -16,7 +16,7 @@ Before prompting, make a short internal concept card:
 - Three candidate concepts: different compositions or mechanisms, not color variants.
 - Selected concept: essential subjects expressing one action, relation, or characteristic state.
 - Ambiguity check: what other topics could this image equally represent?
-- Black and ivory roles: the gesture and material each contributes.
+- Black and ivory roles: name the black path carrying structure or action, the edge defined by ivory alone, and any meaningful opening or overlap. Use only applicable roles; do not invent gaps or contacts just to fill the card.
 
 Do this without requiring user approval or exposing a lengthy brainstorm. Show only a short direction when useful.
 

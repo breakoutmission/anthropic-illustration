@@ -11,7 +11,7 @@ Subject: [compact subject or group, simplified forms, and the intended action, r
 Scene/backdrop: uniform full-bleed opaque [name, hex] field; broad empty margins.
 Line choreography: [a few long gestures, where their widths swell/narrow, which unequal loops turn back, and where contours intentionally stop].
 Style/medium: Anthropic editorial gestures in opaque near-black #141413; contour-scale weight with local width variation, modestly swollen round ends, broad irregular curves, unequal return loops, incomplete contours. Lines remain contours, not thick ribbons. Ivory is a flat shape, never a shaded fold. Shape-level irregularity without surface texture.
-Ivory role: #FAF9F5 depicts [specific object fill / connected nodes / object-shaped backing]. [State how it meets black contours.] No generic halo or enclosing blob unless the metaphor needs it.
+Ivory role: #FAF9F5 depicts [specific object fill / connected nodes / object-shaped backing]. [Name any edge defined by the fill alone and its meaningful contact with a black path; omit inapplicable roles rather than forcing gaps.] No generic halo or enclosing blob unless the metaphor needs it.
 Composition/framing: [ratio]; one compact focal cluster around [adapted size], balanced but asymmetric, readable small, background visible inside open contours.
 Text: [none, or exact requested wording and placement].
 Avoid: literal object catalogue, uniform technical outline, broad black bands, shaded 3D ribbons, perfect ellipses, identical parallel loops, double-outlined tool shapes, copied motifs, heavy stencil, busy scene, grain, gradients, shadows, gloss, extra colors, unrequested typography, logo, watermark.
