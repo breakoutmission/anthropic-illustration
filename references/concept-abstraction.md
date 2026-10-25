@@ -12,7 +12,7 @@ Before prompting, make a short internal concept card:
 
 - Topic identity: what should a viewer infer without reading the title?
 - Essential cues: the subject forms and action, relation, or state needed for that inference.
-- Details to omit: unnecessary setting, tools, anatomy, decoration or repeated objects.
+- Detail priorities: separate required features, removable detail, and additions to exclude. User-specified features remain required; remove decorative and repeated detail first.
 - Three candidate concepts: different compositions or mechanisms, not color variants.
 - Selected concept: essential subjects expressing one action, relation, or characteristic state.
 - Ambiguity check: what other topics could this image equally represent?
@@ -21,6 +21,8 @@ Before prompting, make a short internal concept card:
 Do this without requiring user approval or exposing a lengthy brainstorm. Show only a short direction when useful.
 
 Choose for topic recognition first, then clarity of the action, relation, or state, economy and reference fit. No fixed cue quota: retain the minimum needed to distinguish the actual subject. A few simplified objects are valid; reject an inventory only when it adds clutter without meaning.
+
+Resolve detail priorities before writing the generation prompt. Specify counts or structures only when they carry identity or satisfy the request; do not enumerate optional seeds, keys, folds, or tools in the positive prompt and then ask a negative prompt to remove them. A required wired keyboard keeps its visible connection, but may lose repetitive key outlines. Simplify the drawing itself before adjusting its canvas scale: shrinking a detailed scene changes occupancy, not internal complexity.
 
 ## Translation operators
 

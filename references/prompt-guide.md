@@ -6,8 +6,9 @@ Use [the abstraction method](concept-abstraction.md) to preserve subject identit
 Use case: stylized-concept
 Asset type: [editorial illustration / cover / social image]
 Primary request: Make [actual topic] recognizable through [one economical action, relation, characteristic state, or appropriate metaphor].
-Identity cues: [essential subjects/features to preserve; no fixed quota].
+Identity cues: [required subjects/features to preserve; no fixed quota; include counts only when necessary].
 Subject: [compact subject or group, simplified forms, and the intended action, relation, or state].
+Detail economy: [omit the relevant redundant details; do not remove user-required features or invent extra props].
 Scene/backdrop: uniform full-bleed opaque [name, hex] field; broad empty margins.
 Line choreography: [a few long gestures, where their widths swell/narrow, which unequal loops turn back, and where contours intentionally stop].
 Style/medium: Anthropic editorial gestures in opaque near-black #141413; contour-scale weight with local width variation, modestly swollen round ends, broad irregular curves, unequal return loops, incomplete contours. Lines remain contours, not thick ribbons. Ivory is a flat shape, never a shaded fold. Shape-level irregularity without surface texture.
@@ -25,7 +26,7 @@ For edits, preserve the actual target's requested composition or identity. A ref
 
 ## One correction at a time
 
-Inspect topic recognition, line character, abstraction, spacing and flatness separately. For a generic metaphor, restore the essential subjects before styling. For excessive literal detail, remove nonessential details and simplify forms before replacing the subject. For line mismatch, redraw path rhythm rather than adding texture or blindly thinning every mark. Preserve already-correct requirements; replace the concept only when necessary.
+Inspect topic recognition, line character, abstraction, spacing and flatness separately. For a generic metaphor, restore the essential subjects before styling. For excessive literal detail, remove nonessential details and simplify forms before replacing the subject. Review internal detail separately from frame occupancy; shrinking the whole group is not a detail correction. For line mismatch, redraw path rhythm rather than adding texture or blindly thinning every mark. Preserve already-correct requirements; replace the concept only when necessary.
 
 ## Output checks
 
