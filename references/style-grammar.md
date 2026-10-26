@@ -31,6 +31,10 @@ Black `#141413`, ivory `#FAF9F5`, and exactly one background family by default:
 
 Choose by reference fit and contrast. Heather, cactus, coral, or oat are useful calm defaults. Topic urgency alone does not force clay. Explicit user colors and backgrounds override defaults. An ivory page-native background is an exception; keep subject contrast through black contours and differentiated pale fills.
 
+## Reviewed line calibration
+
+Read [line calibration](line-calibration.md) before defining stroke behavior. The reviewed M1 family and cross-shape tests refine the general guidance below: thickness changes need visible local edge shape, not merely a smoothly varying stroke. Bends need not thicken. Keep irregularity at shape level, not as grain.
+
 ## Line character
 
 The reference line is an opaque black contour with locally varying width, not a uniform thin technical stroke. It remains a line rather than a broad band or stencil mass. Turns and endpoints sometimes swell modestly. This describes visible shape, not verified drawing tools or physical pen pressure.

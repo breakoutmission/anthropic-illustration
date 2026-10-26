@@ -41,3 +41,9 @@ Wrong subject, lost user-required features, unrequested text, or unintended subj
 Keep this record compact and beside the image: original request; skill Git revision (or file hashes, noting uncommitted changes); generator; references actually passed versus only inspected; generation and correction prompts; output filename/hash and actual dimensions; criterion statuses and observations. Record unavailable metadata as unknown rather than inventing it. Include paths and only the material remaining issues in the user-facing response.
 
 Keep prompts beside final project images. Save a sibling output for revisions unless replacement is explicitly requested. If the tool is unavailable, report the limitation and use a fallback only when authorized by the user and the applicable image-generation instructions.
+
+## Calibrated line instruction
+
+Use the [reviewed line calibration](line-calibration.md) for line-sensitive requests. Describe locally uneven, nonparallel black edges with a few visible bulges, narrowed stretches and slightly flatter stretches; retain solid ink and blunt ends. Avoid pristine variable-width vector splines, periodic width waves, noise, curvature-driven thickening and broad ribbons. “More hand drawn” alone is insufficient.
+
+For explicitly requested SVG/code work, save the drawing source, parameters, SVG and inspected preview instead of inventing a generator prompt. In a user-requested review loop, render one bounded comparison round and wait for feedback. Record preference separately from final acceptance.
