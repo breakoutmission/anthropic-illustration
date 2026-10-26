@@ -1,0 +1,4 @@
+# Versions used for the verified regression render
+svglib==1.6.0
+reportlab==4.5.1
+PyMuPDF==1.27.1

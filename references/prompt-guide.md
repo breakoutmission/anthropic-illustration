@@ -1,4 +1,6 @@
-# Prompt guide
+# Prompt guide and shared acceptance checks
+
+Default: follow [code workflow](code-workflow.md). The prompt template and generator reference-input rules below apply only when the user explicitly requests image generation. Output checks and acceptance criteria apply to both routes.
 
 Use [the abstraction method](concept-abstraction.md) to preserve subject identity before simplifying. Describe the recognizable subjects and one action, relation, or characteristic state concretely. Use a relational metaphor only when it improves communication; keep pure abstraction for explicit requests. The concept card is a reasoning aid, not text to paste wholesale into the generator.
 
@@ -46,4 +48,4 @@ Keep prompts beside final project images. Save a sibling output for revisions un
 
 Use the [reviewed line calibration](line-calibration.md) for line-sensitive requests. Describe locally uneven, nonparallel black edges with a few visible bulges, narrowed stretches and slightly flatter stretches; retain solid ink and blunt ends. Avoid pristine variable-width vector splines, periodic width waves, noise, curvature-driven thickening and broad ribbons. “More hand drawn” alone is insufficient.
 
-For explicitly requested SVG/code work, save the drawing source, parameters, SVG and inspected preview instead of inventing a generator prompt. In a user-requested review loop, render one bounded comparison round and wait for feedback. Record preference separately from final acceptance.
+For default SVG/code work, save the drawing source, parameters, SVG and inspected preview instead of inventing a generator prompt. In a user-requested review loop, render one bounded comparison round and wait for feedback. Record preference separately from final acceptance.

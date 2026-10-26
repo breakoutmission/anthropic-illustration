@@ -1,4 +1,4 @@
 interface:
   display_name: "Anthropic Illustration"
-  short_description: "Create recognizable Anthropic-style gestural illustrations"
-  default_prompt: "Use $anthropic-illustration to simplify my topic recognizably."
+  short_description: "Draw Anthropic-style SVG illustrations with code"
+  default_prompt: "Use $anthropic-illustration to draw my topic as SVG with code and deliver a PNG preview, source, parameters, and review."

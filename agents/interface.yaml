@@ -1,7 +1,7 @@
 interface:
   display_name: "Anthropic Illustration"
-  short_description: "Create recognizable Anthropic-style gestural illustrations"
-  default_prompt: "Use $anthropic-illustration to simplify my topic recognizably."
+  short_description: "Draw Anthropic-style SVG illustrations with code"
+  default_prompt: "Use $anthropic-illustration to draw my topic as SVG with code and deliver a PNG preview, source, parameters, and review."
 compatibility:
   canonical_format: "skill-md"
   adapter_targets: [openai]
@@ -15,4 +15,4 @@ compatibility:
     remote_inline_execution: "forbid"
     remote_metadata_policy: "data-only"
   degradation:
-    openai: "Image generator required."
+    openai: "Code route needs Python and declared rendering dependencies; preserve SVG and disclose a missing preview. Image generation requires explicit user request."

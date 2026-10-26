@@ -37,4 +37,4 @@ For the reviewed transfer tests, stroke changes kept their physical spacing and 
 5. Present the comparison, then wait for user review. Record the exact preference and its scope; do not automatically declare a new variant accepted.
 6. Update rules from feedback, test transfer to materially different shapes, and stop or promote only when the user accepts. A later request for a new composition still requires its own visual checks.
 
-Default image-generation work remains available; explicit code/SVG requests authorize the deterministic drawing branch. Do not silently replace a requested image-generation workflow with code.
+Code/SVG is the default route, including topic-only requests. Follow [code workflow](code-workflow.md) and use the bundled implementation. Image generation remains available only on explicit user request; do not silently replace either an explicitly requested route or a blocked code workflow with the other route.
