@@ -6,6 +6,12 @@ An editorial illustration simplifies a topic while retaining its essential ident
 
 Start from the user's intended subject. Identify the cues that distinguish it from neighboring topics, then identify its central action, relation, or characteristic state. A static object does not need an invented action. Do not invent an unrelated moral or message. Hands, globes and nodes are reference objects, not mandatory motifs.
 
+## Action-bearing meanings
+
+When the input meaning contains an action, depict an element visibly performing it: a hand, a person, a human silhouette, or another subject-appropriate actor. An object naming the topic alone is insufficient: a needle by itself does not communicate threading. Natural processes may use the changing natural subject; do not add a decorative human to every topic. Static subjects still need no invented action.
+
+Choose the instant in which the action is most recognizable. For leaving, a figure can be partly inside and partly outside a boundary; for exchange, make the giving/receiving relationship visible. Identify the place where the action happens, rather than adding a generic movement symbol. Preserve separate ivory forms even at that interaction: black gestures may connect or cross white forms, but distinct white forms must retain background separation.
+
 ## Compact concept pass
 
 Before prompting, make a short internal concept card:
@@ -14,9 +20,9 @@ Before prompting, make a short internal concept card:
 - Essential cues: the subject forms and action, relation, or state needed for that inference.
 - Detail priorities: separate required features, removable detail, and additions to exclude. User-specified features remain required; remove decorative and repeated detail first.
 - Three candidate concepts: different compositions or mechanisms, not color variants.
-- Selected concept: essential subjects expressing one action, relation, or characteristic state.
+- Selected concept: essential subjects expressing one action, relation, or characteristic state. For action, name its actor, most recognizable instant, and focal interaction location.
 - Ambiguity check: what other topics could this image equally represent?
-- Black and ivory roles: name the black path carrying structure or action, the edge defined by ivory alone, and any meaningful opening or overlap. Use only applicable roles; do not invent gaps or contacts just to fill the card.
+- Black and ivory roles: name the black path carrying structure or action, the edge defined by ivory alone, and any meaningful opening or black/ivory overlap. Distinct ivory forms remain separated by background. Use only applicable roles; do not invent gaps or contacts just to fill the card.
 
 Do this without requiring user approval or exposing a lengthy brainstorm. Show only a short direction when useful.
 
